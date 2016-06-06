@@ -1,0 +1,2 @@
+- [ ] Notify if Message from UNDECIDED Key arrives
+- [ ] Remove every Cleartext BodyTag from a Http Upload stanza that is going out
