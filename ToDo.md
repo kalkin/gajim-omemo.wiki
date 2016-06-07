@@ -1,3 +1,4 @@
 - [ ] Notify if Message from UNDECIDED Key arrives
 - [ ] Remove every Cleartext BodyTag from a Http Upload stanza that is going out
 - [ ] Automatically disable E2E Gajim Encryption if OMEMO is active
+- [ ] If only UNDECIDED Keys for contact available, dont send Messages out and warn User
