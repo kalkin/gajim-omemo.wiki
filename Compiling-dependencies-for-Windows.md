@@ -5,10 +5,12 @@ This document is a **DRAFT**. It describes how to compile the `gajim-omemo` depe
 1. Install [python 2.7.x](https://www.python.org/downloads/release/python-279/)
 2. Install [mingw](https://github.com/develersrl/gccwinbinaries) compiler
 4. In PYTHONPATH\Lib\distutils create a file called distutils.cfg and add these lines:
- ```
+
+```
 [build]
 compiler=mingw32
 ```
+
 5. `pip install python-axolotl`
 or
 6. Checkout `git@github.com:tgalal/python-axolotl.git`
