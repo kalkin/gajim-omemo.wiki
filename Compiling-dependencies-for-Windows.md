@@ -12,7 +12,9 @@ compiler=mingw32
 ```
 
 5. `pip install python-axolotl`
+
 or
+
 6. Checkout `git@github.com:tgalal/python-axolotl.git`
 7. Install `python-axolotl` ```python setup.py install```
 
