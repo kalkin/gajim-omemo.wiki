@@ -1,3 +1,1 @@
-- [ ] Remove every Cleartext BodyTag from a Http Upload stanza that is going out
-- [ ] Automatically disable E2E Gajim Encryption if OMEMO is active
-- [x] If only UNDECIDED Keys for contact available, dont send Messages out and warn User
+- Publish Node not only on sign on event in gajim, for example publish it after Plugin is activated
