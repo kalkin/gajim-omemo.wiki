@@ -4,8 +4,13 @@
 2. Download the Plugin from within Gajim
 3. Activate the Plugin in the Plugin Menu
 4. Open a Chat Window with a contact who can use OMEMO
-5. Click the OMEMO Checkbox, and press the Button "Get Device Keys"
-6. Wait until the button disappears (depending on your computer this could take some seconds or a minute)
+5. You should see the OMEMO symbole, click it to activate
+6. Click the OMEMO Symbole, then "Fingerprint" and verify the Fingerprint of your Contact
 7. Chat :)
+
+Some Problems can be solved with a restart of Gajim after Plugin installation
+
+To verify the Keys of your own other Devices, go to the Plugin Menu, select OMEMO -> Configuration -> Known Fingerprints
+and search for Fingerprints with your JID
 
 Dont press the Button "Clear Devices" unless you know what you are doing.
