@@ -1,1 +1,0 @@
-- Publish Node not only on sign on event in gajim, for example publish it after Plugin is activated
