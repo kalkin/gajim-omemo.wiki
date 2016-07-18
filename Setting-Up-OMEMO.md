@@ -15,4 +15,4 @@ You don't need anything with pip at the moment, just use apt:
    3. Install "OMEMO Multi-End and Object Encryption" plugin
    4. restart gajim
 
-At the moment you can not check your own fingerprint or fingerprints of your contacts.
+Verify Fingerprints in the Fingerprint Menu, before you can Chat.
