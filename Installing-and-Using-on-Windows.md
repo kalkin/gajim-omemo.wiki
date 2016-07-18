@@ -10,7 +10,8 @@
 
 Some Problems can be solved with a restart of Gajim after Plugin installation
 
-To verify the Keys of your own other Devices, go to the Plugin Menu, select OMEMO -> Configuration -> Known Fingerprints
+To verify the Keys of your own other Devices, go to the Plugin Menu, 
+select OMEMO -> Configuration -> Known Fingerprints
 and search for Fingerprints with your JID
 
 Dont press the Button "Clear Devices" unless you know what you are doing.
