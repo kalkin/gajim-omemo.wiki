@@ -6,7 +6,7 @@ run gajim with `-l gajim.plugin_system.omemo=DEBUG`
 
 do `pip install --upgrade protobuf`
 
-###after _pip install python-axoltol_ the console says: 
+###after _pip install python-axolotl_ the console says: 
 ```
 curve25519module.c:3:20: fatal error: Python.h  file or folder  not found
 compilation terminated.    
