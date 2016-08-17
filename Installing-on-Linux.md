@@ -20,3 +20,14 @@ Verify Fingerprints in the Fingerprint Menu, before you can Chat.
 If the Plugin doesnt show under Plugins, or its not possible to activate
 
 ```pip install protobuf==2.6.1 python-axolotl```
+
+### Ubuntu
+
+1. check if you have Gajim 0.16.5 or higher
+
+if you have python3 installed use pip2, gajim is a python2 application
+
+2. `sudo apt-get install build-essential libssl-dev libffi-dev python-dev`
+3. `sudo pip install cryptography --upgrade`
+4. `sudo pip install python-axolotl`
+5. Restart Gajim, and activate OMEMO in Gajims PluginManager
