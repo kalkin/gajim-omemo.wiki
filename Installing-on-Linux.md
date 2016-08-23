@@ -23,7 +23,7 @@ If the Plugin doesnt show under Plugins, or its not possible to activate
 
 ### Ubuntu
 
-Tested on Ubuntu 16.04 LTS
+Tested on Ubuntu 16.04 LTS and Ubuntu 14.04.5 LTS
 
 1. check if you have Gajim 0.16.5 or higher
 
