@@ -15,9 +15,11 @@ Tested on Ubuntu 16.04 LTS and Ubuntu 14.04.5 LTS
 if you have python3 installed use pip2, Gajim is a python2 application
 
 2. `sudo apt-get install build-essential libssl-dev libffi-dev python-dev`
-3. `sudo pip install cryptography --upgrade`
-4. `sudo pip install python-axolotl`
-5. Restart Gajim, and activate OMEMO in Gajims PluginManager
+3. `sudo apt-get install python-cryptography`
+4. `sudo apt-get install python-axolotl`
+5. you have to downgrade protobuf due to a bug in python-axolotl
+`sudo pip2 install protobuf==2.6.1`
+6. Restart Gajim, and activate OMEMO in Gajims PluginManager
 
 #### Install latest Gajim-Version
 
